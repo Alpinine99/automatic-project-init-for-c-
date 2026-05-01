@@ -1,24 +1,21 @@
 #!/usr/bin/env bash
 
+# pinit - Initialize a new C++ project skeleton.
+# Usage: pinit <PROJECT_PATH>
+#
+# This script creates a basic C++ project layout with the following structure:
 # my_project/
-# ├── src/                # Source files (.c, .cpp)
-# │   ├── main.cpp        # Entry point
-# │   ├── module1.cpp
-# │   ├── module2.cpp
-# │   └── ...             
+# ├── src/                # Source files (.cpp)
+# │   └── main.cpp        # Entry point
 # ├── include/            # Header files (.h, .hpp)
-# │   ├── module1.h
-# │   ├── module2.h
-# │   └── ...             
 # ├── build/              # Build directory (generated files)
 # ├── bin/                # Binaries directory (generated executables)
 # ├── lib/                # External libraries (if any)
 # ├── tests/              # Test files and test suite
-# │   ├── test_module1.cpp
-# │   └── ...
-# ├── CMakeLists.txt      # Build configuration (if using CMake)
-# ├── Makefile            # Make build script (if using Make)
+# ├── CMakeLists.txt      # Build configuration (generated placeholder)
+# ├── Makefile            # Make build script
 # └── README.md           # Project overview
+
 
 [[ $# == 0 ]] && printf "\e[31;1mE - missing PROJECT_PATH\n\e[0m" >&2 && exit 1
 
